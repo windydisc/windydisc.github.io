@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://formspree.io; form-action 'self'; base-uri 'self'; object-src 'none'">
+    <title>Başvuru - WindyDisc XYZ</title>
+    <meta name="description" content="WindyDisc geliştirici ekibi başvuru formu.">
+    <link rel="canonical" href="https://windydisc.xyz/basvuru.html">
+    <meta name="theme-color" content="#000000">
+    <link rel="icon" href="assets/img/favicon.ico">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <a class="logo" href="./"><img src="assets/img/logo.png" alt="" width="32" height="32"><span class="brand"><span class="brand-name">WindyDisc</span> <span class="brand-xyz">XYZ</span></span></a>
+        <nav class="topnav" aria-label="Sayfalar">
+            <a href="./">Ana Sayfa</a>
+            <a href="ilanlar.html">İlanlar</a>
+            <a href="basvuru.html" aria-current="page">Başvuru</a>
+        </nav>
+    </header>
+
+    <main class="page">
+        <h1>Ekibe Başvur</h1>
+        <p>Deneyimin az olabilir; ne yapmak istediğini açıkça anlatman yeterli.</p>
+
+        <form id="apply-form" class="card form">
+            <label class="field">Başvurduğun ilan
+                <select name="ilan" id="job-select">
+                    <option value="Genel başvuru">Genel başvuru</option>
+                </select>
+            </label>
+            <label class="field">Ad soyad
+                <input type="text" name="ad" required maxlength="80" autocomplete="name">
+            </label>
+            <label class="field">E-posta
+                <input type="email" name="email" required maxlength="254" autocomplete="email">
+            </label>
+            <label class="field">WindyDisc kullanıcı adın <small>İsteğe bağlı</small>
+                <input type="text" name="kullanici_adi" maxlength="20" autocomplete="off">
+            </label>
+            <label class="field">İlgilendiğin alan
+                <select name="alan" required>
+                    <option value="">Seç</option>
+                    <option>Arka yüz</option>
+                    <option>Ön yüz</option>
+                    <option>Android</option>
+                    <option>Tasarım</option>
+                    <option>Güvenlik ve test</option>
+                    <option>Çeviri ve topluluk</option>
+                    <option>Diğer</option>
+                </select>
+            </label>
+            <label class="field">Kendini ve deneyimini anlat
+                <textarea name="deneyim" required minlength="30" maxlength="2000"></textarea>
+            </label>
+            <label class="field">Neden WindyDisc?
+                <textarea name="neden" required maxlength="1000"></textarea>
+            </label>
+            <label class="field">Çalışma bağlantısı <small>İsteğe bağlı: GitHub, portfolyo ve benzeri</small>
+                <input type="url" name="baglanti" maxlength="300" placeholder="https://">
+            </label>
+            <label class="field">Haftada ayırabileceğin süre
+                <select name="sure" required>
+                    <option value="">Seç</option>
+                    <option>5 saatten az</option>
+                    <option>5-10 saat</option>
+                    <option>10-20 saat</option>
+                    <option>20 saatten fazla</option>
+                </select>
+            </label>
+
+            <!-- Formspree: gelen e-postanın konu satırı. -->
+            <input type="hidden" name="_subject" value="WindyDisc ekip başvurusu">
+
+            <!-- Robot tuzağı: insanlar bu alanı görmez. -->
+            <input class="trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <label class="check"><input type="checkbox" name="yas" required> <span>18 yaşını doldurdum.</span></label>
+            <label class="check"><input type="checkbox" name="gizlilik" required> <span><a class="text-link" href="gizlilik.html" target="_blank" rel="noopener">Başvuru gizlilik metnini</a> okudum.</span></label>
+
+            <button type="submit" class="btn btn-solid">Başvuruyu Gönder</button>
+        </form>
+        <noscript><p>Formu göndermek için JavaScript'i açman gerekiyor.</p></noscript>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 WindyDisc. Tüm hakları saklıdır.</p>
+        <a href="https://windydisc.com">windydisc.com</a>
+        <a href="gizlilik.html">Başvuru Gizliliği</a>
+    </footer>
+
+    <dialog id="notice" aria-labelledby="notice-title">
+        <h2 id="notice-title"></h2>
+        <p id="notice-message"></p>
+        <form method="dialog"><button class="btn btn-solid">Tamam</button></form>
+    </dialog>
+
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/basvuru.js"></script>
+</body>
+</html>
