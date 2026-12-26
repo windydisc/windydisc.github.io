@@ -1,0 +1,22 @@
+/* Gizli yönetim paneli (yalnızca ana sayfada) */
+#mascot { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
+
+dialog.admin { width: min(560px, calc(100% - 24px)); max-height: calc(100vh - 32px); overflow-y: auto; text-align: left; }
+dialog.admin h2 { margin: 0; }
+dialog.admin p { margin: 0; }
+dialog.admin form { margin: 0; }
+.admin-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+.admin-note { color: var(--muted); font-size: 14px; }
+.admin-steps { color: var(--muted); font-size: 14px; padding-left: 20px; }
+.admin-status { min-height: 24px; font-size: 14px; }
+dialog.admin .admin-status { margin-top: 14px; color: var(--logo-green); }
+dialog.admin .admin-status.is-error { color: var(--red); }
+#admin-jobs { display: flex; flex-direction: column; gap: 8px; margin-bottom: 24px; }
+.admin-job { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--radius); }
+.admin-job strong { overflow-wrap: anywhere; }
+.admin-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.btn-small { min-height: 36px; padding: 6px 14px; font-size: 13px; }
+.btn-danger { color: var(--red); }
+.btn-danger:hover { border-color: var(--red); }
+.admin-foot { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+dialog.admin h3 { font-size: 16px; margin-bottom: 12px; }
