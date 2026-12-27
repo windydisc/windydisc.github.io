@@ -13,12 +13,12 @@
     <meta property="og:url" content="https://windydisc.xyz/">
     <meta property="og:image" content="https://windydisc.xyz/assets/img/logo.png">
     <link rel="icon" href="assets/img/favicon.ico?v=2">
-    <link rel="stylesheet" href="assets/css/style.css?v=4">
-    <link rel="stylesheet" href="assets/css/admin.css?v=1">
+    <link rel="stylesheet" href="assets/css/style.css?v=5">
+    <link rel="stylesheet" href="assets/css/admin.css?v=2">
 </head>
 <body>
     <header class="topbar">
-        <a class="logo" href="./"><img src="assets/img/logo.svg" alt="" width="32" height="32"><span class="brand"><span class="brand-name">WindyDisc</span> <span class="brand-xyz">XYZ</span></span></a>
+        <a class="logo" href="./"><img src="assets/img/logo.svg" alt="WindyDisc" width="32" height="32"><span class="brand-xyz">XYZ</span></a>
         <nav class="topnav" aria-label="Sayfalar">
             <a href="./" aria-current="page">Ana Sayfa</a>
             <a href="ilanlar.html">İlanlar</a>
@@ -27,35 +27,41 @@
     </header>
 
     <main>
-        <section class="intro wrap">
-            <div>
+        <section class="hero wrap">
+            <div class="hero-text">
                 <p class="eyebrow">Geliştirici ekibi</p>
                 <h1>Çok tecrübeli olman gerekmiyor. <em>Geliştirmek istemen</em> yeterli.</h1>
                 <p class="lead">WindyDisc'i birlikte büyütecek, öğrenmeye açık ve geliştirme odaklı kişiler arıyoruz. Yaptığın küçük bir proje bile bizim için anlamlı.</p>
+                <div class="actions">
+                    <a class="btn btn-solid" href="basvuru.html">Başvur</a>
+                    <a class="btn" href="ilanlar.html">Açık ilanlar</a>
+                </div>
             </div>
-            <img class="mascot" id="mascot" draggable="false" src="assets/img/karakter.png?v=2" width="780" height="1370" alt="Üzerinde WindyDisc logolu tişört olan, başparmağını kaldırmış gri kurt karakteri">
+            <div class="stage">
+                <img class="mascot" id="mascot" draggable="false" src="assets/img/karakter.png?v=2" width="780" height="1370" alt="Üzerinde WindyDisc logolu tişört olan, başparmağını kaldırmış gri kurt karakteri">
+            </div>
         </section>
 
-        <section class="block wrap" aria-labelledby="seeking-title">
-            <div class="block-head">
+        <section class="section wrap" aria-labelledby="seeking-title">
+            <div class="section-head">
                 <h2 id="seeking-title">Aradığımız kişi</h2>
                 <p>Tecrübe listesi değil, tavır arıyoruz.</p>
             </div>
-            <ul class="seeking">
+            <ol class="traits">
                 <li>Bir şeyleri kurcalayıp daha iyi yapmayı sever.</li>
                 <li>Bilmediğini sormaktan ve öğrenmekten çekinmez.</li>
                 <li>Başladığı işi takip eder, takıldığı yeri söyler.</li>
                 <li>Kullanıcının gizliliğini ciddiye alır.</li>
                 <li>18 yaşını doldurmuştur.</li>
-            </ul>
+            </ol>
         </section>
 
-        <section class="block wrap">
-            <div class="block-head">
+        <section class="section wrap">
+            <div class="section-head">
                 <h2>WindyDisc nedir?</h2>
                 <p>Herkes için özgür ve açık olmayı hedefleyen bir sosyal medya: <a class="text-link" href="https://windydisc.com">windydisc.com</a></p>
             </div>
-            <dl class="rows">
+            <dl class="tiles">
                 <div><dt>Stamp</dt><dd>Fotoğraf ve video paylaşımı; beğeni, yorum ve kaydetme.</dd></div>
                 <div><dt>Forum</dt><dd>Müzikten dijital sanata 12 sanat dalında konular.</dd></div>
                 <div><dt>Keşfet</dt><dd>Arama, hashtag'ler, bahsetmeler.</dd></div>
@@ -65,14 +71,13 @@
             </dl>
         </section>
 
-        <section class="block wrap" id="gizlilik">
-            <div class="block-head">
+        <section class="section wrap privacy" id="gizlilik">
+            <div class="section-head">
                 <h2>Gizlilik politikamız</h2>
                 <p>Ekibe katılan herkesin koruyacağı çizgi bu. Tam metin: <a class="text-link" href="https://windydisc.com/legal/gizlilik">Gizlilik Politikası</a></p>
+                <p class="motto">Burada satılacak bir ürün değil, topluluğun bir üyesisin.</p>
             </div>
             <div class="policy">
-                <p class="policy-motto">Burada satılacak bir ürün değil, topluluğun bir üyesisin.</p>
-
                 <details open>
                     <summary>Yalnızca gerekeni alıyoruz</summary>
                     <p>WindyDisc'in çalışması için gerekenleri alıyor, ne olduklarını da açıkça söylüyoruz. Parola düz metin olarak değil, bcrypt ile özetlenerek saklanır. E-posta; doğrulama, giriş ve parola sıfırlama içindir, reklam için kullanılmaz.</p>
@@ -96,12 +101,12 @@
             </div>
         </section>
 
-        <section class="block wrap">
-            <div class="block-head">
+        <section class="section wrap">
+            <div class="section-head">
                 <h2>Nerede katkı verebilirsin?</h2>
                 <p>Güncel pozisyonlar ilan sayfasında yayınlanır. Birini bilmen yeterli, gerisi öğrenilir.</p>
             </div>
-            <dl class="rows">
+            <dl class="areas">
                 <div><dt>Arka yüz</dt><dd>Python, FastAPI, Jinja2, SQLite.</dd></div>
                 <div><dt>Ön yüz</dt><dd>Düz HTML, CSS ve JavaScript.</dd></div>
                 <div><dt>Android</dt><dd>Rust ve Slint.</dd></div>
@@ -111,16 +116,23 @@
             </dl>
         </section>
 
-        <section class="block wrap">
-            <div class="block-head">
+        <section class="section wrap">
+            <div class="section-head">
                 <h2>Başvuru nasıl işler?</h2>
                 <p>Üç adım.</p>
             </div>
-            <ol class="timeline">
+            <ol class="steps">
                 <li><h3>Formu doldur</h3><p>Kendini, ilgilendiğin alanı ve varsa denemelerini anlat.</p></li>
                 <li><h3>İnceleme</h3><p>Başvurun okunur ve değerlendirilir.</p></li>
                 <li><h3>Tanışma</h3><p>Uygun görülürse e-posta ile sana ulaşılır.</p></li>
             </ol>
+            <div class="cta">
+                <div>
+                    <strong>Sıra sende.</strong>
+                    <p>Formu doldur, tanışalım.</p>
+                </div>
+                <a class="btn btn-solid" href="basvuru.html">Başvur</a>
+            </div>
         </section>
     </main>
 
